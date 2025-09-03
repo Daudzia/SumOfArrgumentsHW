@@ -1,0 +1,34 @@
+<html>
+<head>
+  <title>Sum of Arguments and Math Objects</title>
+</head>
+<body>
+  <h2>Sum of Arguments and Trigonometric Values</h2>
+  <p>This activity demonstrates how to sum function arguments and use JavaScript's Math object for trigonometric calculations.</p>
+
+  <p id="demo"></p>
+
+  <script>
+    // Step 7–11: Function to sum all arguments
+    function sumAll() {
+      var sum = 0;
+      for (var i = 0; i < arguments.length; i++) {
+        sum += arguments[i];
+      }
+      return sum;
+    }
+
+    // Step 12: Invoke the function and display the result
+    document.getElementById("demo").innerHTML = "Sum of arguments: " + sumAll(1, 123, 500, 115, 44, 88);
+
+    // Step 13: Trigonometric values (convert degrees to radians first)
+    var radians = 45 * (Math.PI / 180);
+    var value = Math.sin(radians);
+    document.write("Sin 45° is: " + value + "<br>");
+    var value1 = Math.cos(radians);
+    document.write("Cos 45° is: " + value1 + "<br>");
+    var value2 = Math.tan(radians);
+    document.write("Tan 45° is: " + value2 + "<br>");
+  </script>
+</body>
+</html>
